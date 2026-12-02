@@ -1,0 +1,18 @@
+{
+  "name": "SIS-CAMPO ESF | Fiscalização Estratégia Saúde da Família",
+  "short_name": "SIS-CAMPO ESF",
+  "description": "Sistema mobile-first e 100% offline de fiscalização externa in loco direcionado às equipes de Estratégia Saúde da Família (ESF), com exportação em DOCX e PDF.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#064e3b",
+  "theme_color": "#064e3b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2966/2966327.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
